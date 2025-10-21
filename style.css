@@ -1,0 +1,70 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to right, #527fc2, #9efaff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.weather-app {
+  background-color: white;
+  padding: 30px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
+
+input {
+  padding: 10px;
+  font-size: 16px;
+  margin-right: 10px;
+}
+
+button {
+  padding: 10px 15px;
+  font-size: 16px;
+  background-color: #1e90ff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#weatherResult {
+  margin-top: 20px;
+  font-size: 18px;
+}
+
+/* Add this to the existing CSS */
+
+@media (max-width: 600px) {
+  .weather-app {
+    width: 90%;
+    padding: 20px;
+  }
+
+  input, button {
+    display: block;
+    width: 100%;
+    margin: 10px 0;
+  }
+}
+
+/* ✨ Animations */
+#weatherResult {
+  opacity: 0;
+  transition: opacity 0.5s ease-in-out;
+}
+
+#weatherResult.show {
+  opacity: 1;
+}
+
+/* Button hover effect */
+button:hover {
+  background-color: #005fdd;
+  transform: scale(1.05);
+  transition: all 0.3s ease;
+}
